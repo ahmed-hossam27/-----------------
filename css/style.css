@@ -242,7 +242,7 @@ section {
 .gallery-card img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* الصورة تبان كاملة من غير قص */
+  object-fit: contain;
   display: block;
 }
 .gallery-text {
@@ -301,6 +301,69 @@ section {
   height: 100%;
   object-fit: contain;
   display: block;
+}
+
+/* ===== Engineer / Manager ===== */
+.engineer-section {
+  padding: 60px 0;
+  background: var(--black);
+}
+.engineer-card {
+  background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+  border: 1px solid rgba(227, 6, 19, 0.35);
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 10px 40px rgba(227, 6, 19, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+.engineer-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(227, 6, 19, 0.15), transparent 70%);
+}
+.engineer-icon {
+  min-width: 100px;
+  height: 100px;
+  background: rgba(227, 6, 19, 0.12);
+  border: 2px solid var(--red);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: var(--red);
+  flex-shrink: 0;
+}
+.engineer-info {
+  position: relative;
+  z-index: 2;
+}
+.engineer-info .tag {
+  color: var(--red);
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+.engineer-info h3 {
+  font-weight: 900;
+  font-size: 1.7rem;
+  margin: 8px 0 10px;
+  color: #fff;
+}
+.engineer-info p {
+  color: var(--gray);
+  margin: 0;
+  font-size: 0.98rem;
+  max-width: 550px;
 }
 
 /* ===== Tips strip ===== */
@@ -481,5 +544,13 @@ footer p {
   }
   .gallery-card .img-wrap {
     height: 200px;
+  }
+  .engineer-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 25px;
+  }
+  .engineer-info p {
+    max-width: 100%;
   }
 }
